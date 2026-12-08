@@ -1,0 +1,6 @@
+herramientas/entrada/*
+!herramientas/entrada/.gitkeep
+herramientas/salida-stickers/
+herramientas/salida-pared/
+.DS_Store
+Thumbs.db
